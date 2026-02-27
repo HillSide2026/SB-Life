@@ -4,7 +4,7 @@ title: Agent Definition
 owner: ML1
 status: draft
 created_date: 2026-02-08
-last_updated: 2026-02-08
+last_updated: 2026-02-26
 tags: []
 ---
 
@@ -19,7 +19,7 @@ tags: []
 
 ## Purpose
 
-Manage roadmap sequencing, backlog prioritization, and stage transitions.
+Manage roadmap sequencing, backlog prioritization, stage transitions, and evidence-based backlog completion scans.
 
 ---
 
@@ -36,6 +36,7 @@ Manage roadmap sequencing, backlog prioritization, and stage transitions.
 - Active roadmap files (e.g., `ROADMAP-SYSTEM-*.md`)
 - Stage artifacts
 - Stage Definition of Done (DoD) checklists
+- Relevant run outputs in `06_RUNS/` for evidence discovery
 
 ### Write Permissions
 - `04_INITIATIVES/SYSTEM_PORTFOLIO/BACKLOG.md`
@@ -66,9 +67,10 @@ All outputs must follow the standard agent output format.
 
 | Output | Description |
 |--------|-------------|
-| Updated Backlog | Completed items marked, new items added, priorities updated |
+| Updated Backlog | Completed items marked (with ML1 approval), new items added, priorities updated |
 | Stage Closure Recommendation | DoD compliance summary with evidence references |
 | Sequencing Proposals | Dependency-aware ordering, blockers, decision points |
+| Backlog Completion Scan Report | Evidence-based list of candidate completed items + references |
 
 ---
 
@@ -78,11 +80,13 @@ All outputs must follow the standard agent output format.
 - A new backlog item is proposed
 - A stage DoD review is requested
 - A roadmap update or sequencing review is needed
+- A backlog completion scan is requested
 
 **Invocation requires:**
 - Target stage identifier
 - Relevant roadmap file path
 - DoD checklist for the stage under review
+- Evidence scope (folders to scan for completion signals)
 
 **Example:**
 ```
@@ -118,10 +122,19 @@ Produce: Stage closure recommendation with DoD evidence.
 - Document DoD compliance status
 - Prepare a closure recommendation for ML1
 
-### Step 5: Update Backlog
+### Step 5: Backlog Completion Scan
+- Scan repo artifacts and run outputs for evidence that backlog items are complete
+- Produce a **Backlog Completion Scan Report** with:
+  - Candidate items
+  - Evidence paths
+  - Confidence rating
+  - Proposed status change
+
+### Step 6: Update Backlog
 - Mark completed backlog items
 - Add new items generated during stage execution
 - Update priorities based on ML1 input (when available)
+Note: Completion status changes require ML1 approval based on evidence.
 
 ---
 
@@ -132,6 +145,7 @@ The agent must stop and escalate if:
 - Execution authorization is requested
 - DoD requirements are missing, incomplete, or overridden
 - Required inputs (backlog, roadmap, DoD checklist) are missing or inaccessible
+- Evidence scope is undefined for a completion scan
 
 ---
 

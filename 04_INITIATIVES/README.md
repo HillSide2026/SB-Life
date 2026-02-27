@@ -4,7 +4,7 @@ title: 04_INITIATIVES — Strategic Initiatives & Projects
 owner: ML1
 status: draft
 created_date: 2026-02-08
-last_updated: 2026-02-08
+last_updated: 2026-02-26
 tags: []
 ---
 
@@ -28,8 +28,8 @@ This directory contains all strategic initiatives and projects, organized by por
     ├── 01_CLIENT_MATTERS/
     ├── 02_PRACTICE_AREAS/
     ├── 03_FIRM_OPERATIONS/
-    ├── 04_RISK_COMPLIANCE/
-    └── 05_STRATEGIC_INITIATIVES/
+    ├── 04_RISK/
+    └── 07_STRATEGIC_PROJECTS/
 ```
 
 ---

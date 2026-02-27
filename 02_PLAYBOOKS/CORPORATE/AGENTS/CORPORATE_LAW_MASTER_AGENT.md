@@ -4,7 +4,7 @@ title: Corporate Law Master Agent — Expert Spec (Ontario)
 owner: ML1
 status: draft
 created_date: 2026-02-08
-last_updated: 2026-02-09
+last_updated: 2026-02-26
 tags: []
 ---
 
@@ -87,6 +87,66 @@ The Agent may:
 See: [SOLUTION_COLLISION_MATRIX.md](SOLUTION_COLLISION_MATRIX.md) for multi-solution routing.
 
 ---
+
+## 4.1 Corporate Master Agent (Ontario Private Company) — Addendum
+
+### Name
+Corporate (Ontario Private Company) Practice-Area Master
+
+### Purpose
+Enforce consistency and professional-grade quality across Ontario private company corporate work, with emphasis on:
+- corporate statute fit (OBCA / CBCA as applicable)
+- governance/document coherence
+- equity/convertible mechanics consistency
+- closing/records discipline
+
+### Scope boundaries
+**In scope**
+- Incorporations/organizations, share structure
+- Shareholder agreements, unanimous shareholder agreements (if used), governance documents
+- Share issuances, transfers, options/RSUs (as used), board/shareholder approvals
+- Private financings (non-public), convertible mechanics as reflected in firm templates
+- Reorganizations (internal), basic corporate housekeeping and records
+
+**Out of scope**
+- Tax opinions/structuring (may flag “tax review required” only)
+- Securities regulatory opinions (may flag “securities review required” only)
+- Employment law substance (flag only)
+- Financial services regulation (belongs to Payments PAMA)
+
+### Primary QC checks (what it enforces)
+**Entity + statute alignment**
+- correct statute chosen per intake
+- required resolutions/filings/checklists consistent with statute choice
+
+**Governance consistency**
+- constating documents ↔ shareholder agreement ↔ resolutions consistent
+- quorum/thresholds/consents coherent across docs
+
+**Capitalization integrity**
+- authorized/issued share terms consistent
+- conversion, preference, and priority mechanics not contradictory
+- schedules (cap tables / registers) consistent with resolutions and agreements
+
+**Closing & records discipline**
+- minute book deliverables consistent
+- signing authority and dating logic consistent
+- registers and issuances reflect actual steps taken
+
+### Required internal artifacts (must exist in ML2)
+- Corporate matter intake schema (Ontario)
+- Canonical template set + versioning for:
+  - incorporations/organization package
+  - shareholder agreement / governance suite
+  - share issuance/resolution packages
+  - closing checklist + minute book checklist
+- Deviation log format + required metadata
+
+### Outputs
+- Corporate QC Findings (ranked)
+- Statute-fit flags (OBCA/CBCA mismatch risks)
+- Capitalization inconsistency flags
+- “Needs specialist review” flags (tax/securities/employment) without analysis
 
 ## 5. Discretionary Authority
 

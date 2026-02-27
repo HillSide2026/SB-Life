@@ -5,7 +5,7 @@ owner: ML1
 status: draft
 version: 1.0
 created_date: 2026-02-14
-last_updated: 2026-02-14
+last_updated: 2026-02-26
 tags: [invariant, boundary, ontology, governance]
 ---
 
@@ -35,6 +35,16 @@ ML2 explicitly excludes the following artifact classes:
 - Secrets (tokens, credentials, key material)
 - CI configuration and tooling config
 - Repository metadata and container artifacts (e.g., VCS plumbing)
+- External systems themselves (e.g., Gmail, Calendar, SharePoint), even when integrated
+
+## Amendment (Approved 2026-02-26) — System Boundary vs ML2 Boundary
+
+This amendment clarifies that **ML2 remains the repository system of record**, while the **System** may include explicitly incorporated execution surfaces.
+
+- **ML2 boundary (unchanged):** governed artifacts and operating rules stored in the repo.
+- **System scope (expanded):** ML2 + explicitly incorporated integration surfaces (e.g., Gmail, Calendar, SharePoint) that are governed by policy and allowlists.
+- Integrated surfaces are **not ML2**; they are external systems governed by ML2 doctrine and policy.
+- Data becomes ML2 only when captured into governed artifacts (e.g., runs, logs, summaries) inside the repo.
 
 ## Test (Boundary Check)
 If the system were reimplemented in a different execution engine, ML2 artifacts must remain intact and authoritative.

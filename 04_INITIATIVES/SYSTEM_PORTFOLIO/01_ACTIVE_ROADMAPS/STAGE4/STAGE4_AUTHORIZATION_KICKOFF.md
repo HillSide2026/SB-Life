@@ -4,7 +4,7 @@ title: Stage 4 — Authorization & Kickoff
 owner: ML1
 status: draft
 created_date: 2026-02-11
-last_updated: 2026-02-11
+last_updated: 2026-02-26
 tags: []
 ---
 
@@ -15,6 +15,7 @@ tags: []
 - Owner: ML1
 - Date: 2026-01-26
 - Approved: 2026-01-26
+- Execution status: PAUSED (pending Stage 2/3 completion)
 
 ## Purpose
 Define **Stage 4 — Controlled Action & Release Layer**, including controlled authority elevation and a structured write path (governed, not autonomous).

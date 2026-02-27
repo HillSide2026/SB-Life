@@ -4,7 +4,7 @@ title: Contracts Master Agent — Expert Spec (Ontario)
 owner: ML1
 status: draft
 created_date: 2026-02-08
-last_updated: 2026-02-09
+last_updated: 2026-02-26
 tags: []
 ---
 
@@ -86,6 +86,58 @@ The Agent may:
 See: [SOLUTION_COLLISION_MATRIX.md](SOLUTION_COLLISION_MATRIX.md) for multi-solution routing.
 
 ---
+
+## 4.1 Contract Law Master Agent (Ontario Commercial Contracts) — Addendum
+
+### Name
+Contract Law Practice-Area Master (Ontario Commercial)
+
+### Purpose
+Enforce consistency and quality in commercial contract drafting/review, focusing on:
+- risk allocation architecture
+- definitional/cross-reference integrity
+- remedies/termination coherence
+- Ontario-appropriate enforceability hygiene (without offering legal advice)
+
+### Scope boundaries
+**In scope**
+- services agreements, supply/vendor agreements, licensing, NDAs
+- amendments, SOWs, purchase terms where based on firm templates
+- general commercial contracting used by the firm
+
+**Out of scope**
+- employment agreements (flag only)
+- consumer protection-heavy consumer contracts (unless ML2 has specific templates)
+- regulated financial services agreements (belongs to Payments PAMA)
+
+### Primary QC checks
+**Definitions integrity**
+- undefined terms, circular definitions, inconsistent usage
+
+**Cross-reference integrity**
+- broken references, conflicting sections, survival conflicts
+
+**Risk allocation architecture**
+- limitation of liability ↔ indemnities ↔ warranty/disclaimer ↔ insurance aligned
+- cap/carve-outs not internally contradictory
+
+**Termination/remedies coherence**
+- cure periods, "material breach" triggers, convenience termination aligned with payment/fees and transition
+
+**Boilerplate discipline**
+- governing law/venue consistent with intake (Ontario unless specified)
+- assignment/novation, subcontracting, notices, counterparts, e-signing clauses consistent with firm approach
+
+### Required ML2 artifacts
+- Contract playbook (Ontario default positions + fallback positions) - ML1-approved
+- Canonical templates by agreement type + clause library
+- "Fallback ladder" registry (what concessions are acceptable, tied to risk tier)
+
+### Outputs
+- Contract QC Findings (ranked)
+- Allocation coherence score
+- Drift report vs template version
+- Fallback issues to escalate (when requested position exceeds approved fallback ladder)
 
 ## 5. Discretionary Authority
 

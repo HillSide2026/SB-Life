@@ -4,7 +4,7 @@ title: Payment Services Master Agent — Expert Spec (Canada)
 owner: ML1
 status: draft
 created_date: 2026-02-08
-last_updated: 2026-02-09
+last_updated: 2026-02-26
 tags: []
 ---
 
@@ -118,6 +118,62 @@ The Agent may:
 See: [SOLUTION_COLLISION_MATRIX.md](../SOLUTION_COLLISION_MATRIX.md) for multi-solution routing.
 
 ---
+
+## 4.1 Financial Services Master Agent (Payments Focus — Canada/Ontario) — Addendum
+
+### Name
+Financial Services Practice-Area Master (Payments — Canada)
+
+### Purpose
+Enforce consistency and quality across payments-focused financial services matters, emphasizing:
+- role clarity (who does what)
+- funds flow clarity
+- responsibility and liability chain coherence
+- compliance posture consistency as reflected in ML2-approved frameworks
+
+This agent does not give regulatory opinions. It enforces internal consistency and posture alignment.
+
+### Scope boundaries
+**In scope**
+- payments program structures, processing/settlement arrangements
+- platform/merchant/processor contractual frameworks
+- outsourcing/service provider controls related to payments operations
+- policies/procedures alignment checks if ML2 contains approved policies
+
+**Out of scope**
+- formal regulatory opinions
+- securities matters
+- pure corporate governance (belongs to Corporate PAMA)
+
+### Primary QC checks
+**Role + responsibility mapping**
+- roles are consistently described across documents (no contradictory characterization)
+- operational responsibilities match contractual allocation
+
+**Funds flow mapping**
+- consistent description of money movement, custody, settlement timing
+- reconciliation/chargebacks/refunds authority aligned across docs
+
+**Liability chain coherence**
+- indemnities, limitations, audit rights, compliance obligations map cleanly across parties
+- no "gap party" bearing risk without contractual back-to-back coverage
+
+**Compliance posture consistency**
+- internal summaries, agreements, and operational descriptions do not contradict ML2-approved compliance posture
+- flags when matter facts imply higher regulatory sensitivity than the selected template assumes
+
+### Required ML2 artifacts
+- Payments role/funds-flow schema (canonical)
+- Template suite for processor/merchant/platform arrangements used by the firm
+- Compliance posture statements (ML1-approved) used internally for consistency checking
+- Escalation triggers list (when specialist review is mandatory)
+
+### Outputs
+- Payments QC Findings (ranked)
+- Role inconsistency flags
+- Funds-flow inconsistency flags
+- Liability-chain gap flags
+- "Mandatory specialist review" triggers (without analysis)
 
 ## 5. Discretionary Authority
 

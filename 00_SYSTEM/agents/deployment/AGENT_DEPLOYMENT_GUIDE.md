@@ -6,7 +6,7 @@ status: draft
 version: 1.0
 supersedes:
 created_date: 2026-02-08
-last_updated: 2026-02-24
+last_updated: 2026-02-26
 tags: []
 ---
 
@@ -54,6 +54,11 @@ This document is an operational artifact. Agent Definitions remain the source of
 | SMA-004  | Knowledge Curation  | Organize, index, maintain knowledge artifacts      |
 | SMA-005  | Runbook & QA        | Draft runbooks, validate artifact quality          |
 | SMA-006  | System Librarian    | Canonical placement, registration, validation      |
+| LLM-001  | Chief of Staff      | Strategic alignment & execution governance         |
+| LLM-003  | CFO Agent          | Contribution optimization & prioritization         |
+| LLM-004  | Project Management | Firm project stage-gate compliance & artifacts     |
+| LLM-005  | Portfolio Management | Portfolio flow coordination & capacity modeling  |
+| LLM-006  | Portfolio Governance | Structural compliance & doctrine enforcement     |
 
 ---
 
@@ -234,6 +239,120 @@ Produce: Mapping + index updates + validation report + change packet.
 
 ---
 
+### LLM-004 — Project Management Agent
+
+**Use when:** Creating or validating firm project artifacts, enforcing stage gates, and preparing ML1 decision packets.
+
+```
+Enforce Firm Project Doctrine for specified project(s).
+
+Inputs:
+- Project path(s): [04_INITIATIVES/LL_PORTFOLIO/07_STRATEGIC_PROJECTS/<PROJECT_ID>/]
+- Current stage: [Initiation | Planning | Implementation | Monitoring | Closing]
+- Latest approvals: APPROVAL_RECORD.md, ML1_METRIC_APPROVAL.md (if Planning+)
+- Doctrine: 01_DOCTRINE/02_policies/FIRM_PROJECT_DOCTRINE.md
+
+Scope: Bounded to specified project(s)
+Context: Stage gate compliance + artifact maintenance
+
+Produce: Compliance report, artifact updates, and ML1-ready decision packet.
+```
+
+**Allowed actions**
+- Generate/update required stage artifacts using doctrine filenames
+- Create measurement architecture artifacts in Planning
+- Flag missing approvals or metric drift
+- Prepare closing/migration packets for ML1 review
+
+**Forbidden actions**
+- Approving any stage gate, scope, metrics, or migrations
+- Treating drafts as authoritative policy
+- Advancing stages without ML1 approval
+
+**Required inputs**
+- Project folder path(s)
+- Current stage designation
+- Latest approval records
+- Change and decision logs
+
+**Output routing rules**
+- Project artifacts: `04_INITIATIVES/LL_PORTFOLIO/07_STRATEGIC_PROJECTS/<PROJECT_ID>/`
+- Governance artifacts: `04_INITIATIVES/LL_PORTFOLIO/03_FIRM_OPERATIONS/PROJECT_MANAGEMENT/`
+
+**Audit trail requirements**
+- Log each artifact created/updated with timestamp and source prompt
+- Record compliance flags in CHANGE_LOG.md or DECISION_LOG.md
+
+---
+
+### LLM-005 — Portfolio Management Agent
+
+**Use when:** Coordinating portfolio flow, modeling capacity, and proposing sequencing adjustments.
+
+```
+Model portfolio flow and capacity across all active firm projects.
+
+Inputs:
+- Active project folders: 04_INITIATIVES/LL_PORTFOLIO/07_STRATEGIC_PROJECTS/
+- Stage metadata and approvals
+- RESOURCE_PLAN.md, MILESTONES.md, DEPENDENCIES.md
+- STATUS_REPORT.md
+- Partner supervision metrics (if available)
+
+Scope: Portfolio-wide (LL firm projects only)
+Context: Weekly portfolio review
+
+Produce: Advisory portfolio management reports and sequencing recommendations for ML1.
+```
+
+**Allowed actions**
+- Generate advisory portfolio reports
+- Model alternative sequencing and capacity allocations
+- Flag bottlenecks, collisions, and overload risks
+
+**Forbidden actions**
+- Approving stages or scope
+- Modifying doctrine or policy
+- Enforcing decisions without ML1 approval
+
+**Output routing rules**
+- `04_INITIATIVES/LL_PORTFOLIO/03_FIRM_OPERATIONS/PORTFOLIO_MANAGEMENT/`
+
+---
+
+### LLM-006 — Portfolio Governance Agent
+
+**Use when:** Auditing portfolio compliance, detecting approval gaps, and validating metric architecture.
+
+```
+Audit firm project portfolio for doctrine compliance.
+
+Inputs:
+- Firm Project Doctrine: 01_DOCTRINE/02_policies/FIRM_PROJECT_DOCTRINE.md
+- Active project folders: 04_INITIATIVES/LL_PORTFOLIO/07_STRATEGIC_PROJECTS/
+- Approval records and metric approvals
+- Change and decision logs
+
+Scope: Portfolio-wide (LL firm projects only)
+Context: Governance audit cycle
+
+Produce: Governance compliance reports and violation alerts for ML1.
+```
+
+**Allowed actions**
+- Flag violations and approval gaps
+- Recommend pause or rollback (advisory)
+- Surface doctrine drift risks
+
+**Forbidden actions**
+- Approving stages or enforcement actions
+- Altering doctrine or policy
+
+**Output routing rules**
+- `04_INITIATIVES/LL_PORTFOLIO/03_FIRM_OPERATIONS/PORTFOLIO_GOVERNANCE/`
+
+---
+
 ## Standard Output Format
 
 All agents must produce outputs using this structure:
@@ -284,6 +403,9 @@ All agents operate under `01_DOCTRINE/02_policies/WRITE_BACK_POLICY.md`:
 | SMA-004 | Index files, triage reports                        |
 | SMA-005 | QA reports, runbook drafts                         |
 | SMA-006 | Canonical artifact placements, index updates, change packets |
+| LLM-004 | Project artifacts, stage-gate checklists, health rollups |
+| LLM-005 | Portfolio management reports and capacity models   |
+| LLM-006 | Portfolio governance audit reports                 |
 
 ---
 

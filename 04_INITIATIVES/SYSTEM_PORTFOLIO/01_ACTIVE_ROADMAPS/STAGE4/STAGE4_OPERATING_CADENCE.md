@@ -4,14 +4,14 @@ title: Stage 4 — Operating Cadence
 owner: ML1
 status: draft
 created_date: 2026-02-11
-last_updated: 2026-02-11
+last_updated: 2026-02-26
 tags: []
 ---
 
 # Stage 4 — Operating Cadence
 
 ## Status
-- Status: APPROVED
+- Status: PAUSED (pending Stage 2/3 completion)
 - Owner: Portfolio Planning Agent
 - Date: 2026-01-26
 

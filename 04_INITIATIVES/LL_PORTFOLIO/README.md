@@ -4,7 +4,7 @@ title: LL_PORTFOLIO — Levine Law Workstream Registry
 owner: ML1
 status: draft
 created_date: 2026-02-08
-last_updated: 2026-02-08
+last_updated: 2026-02-26
 tags: []
 ---
 
@@ -36,10 +36,10 @@ LL_PORTFOLIO/
 ├── 01_ACCOUNTING/               # Historical fact
 ├── 02_PRACTICE_AREAS/           # Durable legal operating knowledge
 ├── 03_FIRM_OPERATIONS/          # How the firm runs
-├── 04_RISK_COMPLIANCE/          # Defensive clarity
+├── 04_RISK/          # Defensive clarity
 ├── 05_MATTER_DOCKETING/         # Delivery overlay for matters
 ├── 06_FINANCIAL_PORTFOLIO/      # Models & constraints (not decisions)
-├── 07_STRATEGIC_INITIATIVES/    # Change and evolution
+├── 07_STRATEGIC_PROJECTS/       # Change and evolution
 └── 08_MARKETING/                # Pre-matter pipeline (leads → onboarding)
 ```
 
@@ -92,7 +92,7 @@ You must not infer, reorder, merge, or repurpose these folders.
 
 ---
 
-### 04_RISK_COMPLIANCE
+### 04_RISK
 
 **Purpose:** Defensive clarity and audit readiness.
 
@@ -139,7 +139,7 @@ You must not infer, reorder, merge, or repurpose these folders.
 
 ---
 
-### 07_STRATEGIC_INITIATIVES
+### 07_STRATEGIC_PROJECTS
 
 **Purpose:** Change, experimentation, and future direction.
 
