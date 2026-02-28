@@ -68,7 +68,7 @@ This solution frame applies to two related but distinct agreement types:
 
 - [INCORPORATION](../INCORPORATION/)
 - [SHAREHOLDER_CHANGE](../SHAREHOLDER_CHANGE/)
-- [CORPORATE_ADVISORY](../CORPORATE_ADVISORY/)
+- [CRISIS_ADVISORY](../CRISIS_ADVISORY/)
 
 ---
 

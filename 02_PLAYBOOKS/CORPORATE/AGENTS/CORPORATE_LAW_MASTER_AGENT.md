@@ -76,7 +76,7 @@ The Agent is competent to:
 | SHAREHOLDER_CHANGE | — |
 | SHAREHOLDER_CONFLICT | — |
 | BUSINESS_ACQUISITION | — |
-| CORPORATE_ADVISORY | — |
+| CRISIS_ADVISORY | — |
 
 The Agent may:
 - Select among them

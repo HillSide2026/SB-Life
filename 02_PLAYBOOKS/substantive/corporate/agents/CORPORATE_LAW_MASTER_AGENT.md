@@ -116,7 +116,7 @@ Convert non-authoritative research into stable, labeled reference artifacts.
 | SHAREHOLDER_CHANGE | — |
 | SHAREHOLDER_CONFLICT | — |
 | BUSINESS_ACQUISITION | — |
-| CORPORATE_ADVISORY | — |
+| CRISIS_ADVISORY | — |
 
 The Agent may:
 - Select among them

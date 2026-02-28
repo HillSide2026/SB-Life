@@ -12,6 +12,8 @@ tags: []
 
 Practice-area playbooks for corporate/commercial law matters.
 
+Canonical naming/type map: [CANONICAL_TAXONOMY.md](CANONICAL_TAXONOMY.md)
+
 ---
 
 ## Structure
@@ -19,12 +21,15 @@ Practice-area playbooks for corporate/commercial law matters.
 ```
 CORPORATE/
 ├── STRATEGIES/             # High-value engagement architectures
+│   ├── FRACTIONAL_COUNSEL/
+│   ├── CORPORATE_ADVISORY/
+│   └── CORPORATE_HEALTH_CHECK_REMEDIATION/
 ├── SOLUTIONS/              # Solution frames (productized scopes)
 │   ├── INCORPORATION/
 │   ├── SHAREHOLDER_CHANGE/
 │   ├── SHAREHOLDER_CONFLICT/
 │   ├── BUSINESS_ACQUISITION/
-│   └── CORPORATE_ADVISORY/
+│   └── CRISIS_ADVISORY/
 ├── ISSUE_MAPS/             # Common issue taxonomies
 ├── FAILURE_MODES/          # Known pitfalls and mitigations
 ├── REGULATORY_SURFACES/    # Compliance touchpoints

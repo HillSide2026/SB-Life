@@ -10,4 +10,7 @@ tags: []
 
 # Risk Surface: Fractional Counsel / Legal Function as a Service
 
-- TBD
+- De facto director / shadow governance exposure from role drift
+- Advisory-to-execution boundary breaches (authority confusion)
+- Oppression risk from perceived non-neutral influence
+- Incomplete minute-book and record-integrity follow-through

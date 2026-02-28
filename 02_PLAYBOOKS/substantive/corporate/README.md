@@ -37,12 +37,15 @@ Practice-area playbooks for corporate/commercial law matters.
 
 ```
 corporate/
+├── strategies/             # Engagement-level orchestration
+│   ├── fractional_counsel/
+│   └── corporate_advisory/
 ├── solutions/              # Matter-type workflows
 │   ├── incorporation/
 │   ├── shareholder_change/
 │   ├── shareholder_conflict/
 │   ├── business_acquisition/
-│   └── corporate_advisory/
+│   └── crisis_advisory/
 ├── issue_maps/             # Common issue taxonomies
 ├── failure_modes/          # Known pitfalls and mitigations
 ├── regulatory_surfaces/    # Compliance touchpoints
@@ -51,6 +54,10 @@ corporate/
 ```
 
 ---
+
+## STRATEGIES
+
+High-value engagement architectures that orchestrate multiple solutions over time.
 
 ## SOLUTIONS
 

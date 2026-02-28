@@ -56,7 +56,7 @@ This solution includes an explicit branch for selecting the statute.
 ## Adjacent Solutions
 
 - [SHAREHOLDER_CHANGE](../SHAREHOLDER_CHANGE/)
-- [CORPORATE_ADVISORY](../CORPORATE_ADVISORY/)
+- [CRISIS_ADVISORY](../CRISIS_ADVISORY/)
 
 ---
 

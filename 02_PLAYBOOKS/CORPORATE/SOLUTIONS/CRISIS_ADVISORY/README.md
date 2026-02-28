@@ -64,7 +64,7 @@ Crisis response is not merely operational triage — it is fiduciary performance
 
 ## Execution Playbook
 
-- ../../../substantive/corporate/solutions/corporate_advisory/
+- ../../STRATEGIES/CORPORATE_ADVISORY/
 
 ## Solution Components
 

@@ -12,16 +12,23 @@ tags: []
 
 ## Purpose
 
-- TBD
+Provide ongoing outside-general-counsel coverage for private companies without transferring corporate decision authority.
 
 ## In Scope
 
-- TBD
+- Board process and governance architecture support
+- Recurring legal risk triage across corporate workstreams
+- Transaction readiness and document coherence checks
+- Escalation and routing into corporate Solutions as needed
 
 ## Out of Scope
 
-- TBD
+- Acting as director/officer without appointment
+- Signing authority or execution authority
+- Litigation strategy and court-facing conduct
+- Specialist tax, securities, employment, and payments-regulatory opinions
 
 ## Related Funnels
 
-- funnel-01 (active)\n- funnel-02 (planned)
+- funnel-01 (active)
+- funnel-02 (planned)

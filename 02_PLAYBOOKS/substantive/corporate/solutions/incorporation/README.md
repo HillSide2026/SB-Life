@@ -73,7 +73,7 @@ This solution includes an explicit branch for selecting the statute.
 ## Adjacent Solutions
 
 - [SHAREHOLDER_CHANGE](../shareholder_change/)
-- [CORPORATE_ADVISORY](../corporate_advisory/)
+- [CRISIS_ADVISORY](../../../../CORPORATE/SOLUTIONS/CRISIS_ADVISORY/)
 
 ---
 

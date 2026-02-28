@@ -26,4 +26,4 @@ Structured exposure categories for crisis advisory matters.
 
 ## Execution Playbook Reference
 
-- ../../../substantive/corporate/solutions/corporate_advisory/
+- ../../STRATEGIES/CORPORATE_ADVISORY/

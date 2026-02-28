@@ -91,6 +91,5 @@ The solution frame specifies *which* components are typically relevant, not *how
 | 3 | SHAREHOLDER_CHANGE | New Shareholder Admission · Share Transfer (Internal) · Share Transfer (Third Party) · Share Buy-Back / Redemption |
 | 4 | SHAREHOLDER_CONFLICT | Deadlock Resolution (with or without shareholder agreement) · Minority Oppression Advisory (with or without shareholder agreement) · Forced Exit / Buy-Sell Trigger (with or without shareholder agreement) |
 | 5 | BUSINESS_ACQUISITION | Asset Purchase (Small / Private) · Share Purchase (Private) · Internal Reorganization / Roll-Up · Management Buy-Out / Buy-In · Distressed Acquisition (Non-Insolvency) |
-| 6 | CRISES_ADVISORY | Regulatory Contact (Non-Payments) · Shareholder Breakdown · Transactional Collapse / Walk-Away · Contract Dispute |
-| 7 | FRACTIONAL_COUNSEL | Early-Stage General Counsel · Scaling / Growth-Stage Counsel · Transaction-Heavy Support · Board & Governance Support · Founder-Only Advisory |
-| 8 | CAP_TABLE_CLEAN-UP | Founder Exit · Cap Table |
+| 6 | CRISIS_ADVISORY | Regulatory Contact (Non-Payments) · Shareholder Breakdown · Transactional Collapse / Walk-Away · Contract Dispute |
+| 7 | CAP_TABLE_CLEAN-UP | Founder Exit · Cap Table |

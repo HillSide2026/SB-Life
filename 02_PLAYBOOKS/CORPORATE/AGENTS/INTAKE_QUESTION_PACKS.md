@@ -123,17 +123,17 @@ Structured questions ensure the Agent gathers necessary facts before proceeding.
 
 ---
 
-## CORPORATE_ADVISORY
+## CRISIS_ADVISORY
 
-### Pack: ADV-CORE
+### Pack: CRI-CORE
 
 | # | Question | Why It Matters |
 |---|----------|----------------|
-| 1 | What is the specific question or issue? | Scope |
-| 2 | Is this related to an existing matter or new? | Context |
-| 3 | What is the time sensitivity? | Priority |
-| 4 | Are there any pending corporate actions (meeting, resolution, filing)? | Urgency |
-| 5 | Does this potentially trigger a transactional Solution? | Classification |
+| 1 | What is the crisis trigger event? | Classification and urgency |
+| 2 | What immediate deadlines exist (board action, filing, notice, response)? | Time-critical control |
+| 3 | Who currently has authority to act (board, officers, shareholders, committee)? | Governance integrity |
+| 4 | Is there a live threat vector (litigation, regulator, creditor, reputational)? | Escalation posture |
+| 5 | Which adjacent solutions are now implicated? | Multi-solution routing |
 
 ---
 

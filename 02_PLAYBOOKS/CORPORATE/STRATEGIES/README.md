@@ -12,6 +12,8 @@ tags: []
 
 Strategy layer for the Corporate practice area.
 
+For canonical naming/type classification (Solutions vs Strategies), see [../CANONICAL_TAXONOMY.md](../CANONICAL_TAXONOMY.md).
+
 Strategies are high-value engagement architectures that may orchestrate multiple solutions. They require ML1 approval to create.
 
 ---
@@ -31,4 +33,5 @@ Each strategy folder must include:
 ## Registered Strategies
 
 - [FRACTIONAL_COUNSEL/](FRACTIONAL_COUNSEL/)
+- [CORPORATE_ADVISORY/](CORPORATE_ADVISORY/)
 - [CORPORATE_HEALTH_CHECK_REMEDIATION/](CORPORATE_HEALTH_CHECK_REMEDIATION/)

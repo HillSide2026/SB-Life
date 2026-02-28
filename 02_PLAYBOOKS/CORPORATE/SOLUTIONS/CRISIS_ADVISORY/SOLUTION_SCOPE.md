@@ -68,4 +68,4 @@ Where a transaction collapses:
 
 ## Execution Playbook Reference
 
-- ../../../substantive/corporate/solutions/corporate_advisory/
+- ../../STRATEGIES/CORPORATE_ADVISORY/

@@ -28,4 +28,4 @@ Structured review expectations for documents typically evaluated in this solutio
 
 ## Execution Playbook Reference
 
-- ../../../substantive/corporate/solutions/corporate_advisory/
+- ../../STRATEGIES/CORPORATE_ADVISORY/

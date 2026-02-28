@@ -12,6 +12,8 @@ tags: []
 
 Solution frames for corporate law problem spaces.
 
+For canonical naming/type classification (Solutions vs Strategies), see [../CANONICAL_TAXONOMY.md](../CANONICAL_TAXONOMY.md).
+
 ---
 
 ## What is a Solution Frame?
@@ -75,7 +77,6 @@ The following solution frame folders are implemented in this directory:
 - [SHAREHOLDER_CONFLICT/](SHAREHOLDER_CONFLICT/)
 - [BUSINESS_ACQUISITION/](BUSINESS_ACQUISITION/)
 - [CRISIS_ADVISORY/](CRISIS_ADVISORY/)
-- [FRACTIONAL_ADVISORY/](FRACTIONAL_ADVISORY/)
 
 ---
 
@@ -89,5 +90,4 @@ The following solution frame folders are implemented in this directory:
 | 4 | SHAREHOLDER_CONFLICT | Deadlock Resolution (with or without shareholder agreement) · Minority Oppression Advisory (with or without shareholder agreement) · Forced Exit / Buy-Sell Trigger (with or without shareholder agreement) |
 | 5 | BUSINESS_ACQUISITION | Asset Purchase (Small / Private) · Share Purchase (Private) · Internal Reorganization / Roll-Up · Management Buy-Out / Buy-In · Distressed Acquisition (Non-Insolvency) |
 | 6 | CRISIS_ADVISORY | Regulatory Contact (Non-Payments) · Shareholder Breakdown · Transactional Collapse / Walk-Away · Contract Dispute |
-| 7 | FRACTIONAL_ADVISORY | Early-Stage General Counsel · Scaling / Growth-Stage Counsel · Transaction-Heavy Support · Board & Governance Support · Founder-Only Advisory |
-| 8 | CAP_TABLE_CLEAN-UP | Founder Exit · Cap Table |
+| 7 | CAP_TABLE_CLEAN-UP | Founder Exit · Cap Table |

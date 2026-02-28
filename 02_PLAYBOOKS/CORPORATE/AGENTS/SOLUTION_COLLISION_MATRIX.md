@@ -116,15 +116,15 @@ Real matters often hit multiple Solutions. This matrix makes routing explicit to
 
 ---
 
-### CORPORATE_ADVISORY × [Any Solution]
+### CRISIS_ADVISORY × [Any Solution]
 
 | Field | Guidance |
 |-------|----------|
-| **Sequence** | ADVISORY may precede, accompany, or follow any Solution |
-| **Rationale** | Advisory is ongoing; other Solutions are transactional |
-| **Common pattern** | Advisory engagement reveals need for specific Solution |
-| **Common traps** | Advisory scope creep into transaction without proper Solution framing |
-| **When to escalate** | Advisory matter reveals conflict or structural issue |
+| **Sequence** | CRISIS_ADVISORY may precede, accompany, or follow any Solution |
+| **Rationale** | Crisis events frequently intersect transactional and governance workstreams |
+| **Common pattern** | A transactional matter destabilizes into crisis escalation |
+| **Common traps** | Treating crisis files as routine advisory and under-scoping governance risk |
+| **When to escalate** | Insolvency proximity, litigation posture, or regulator-facing exposure appears |
 
 ---
 

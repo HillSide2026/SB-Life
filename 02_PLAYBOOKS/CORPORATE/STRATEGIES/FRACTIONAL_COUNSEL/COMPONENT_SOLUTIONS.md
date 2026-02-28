@@ -12,4 +12,9 @@ tags: []
 
 ## Solutions Referenced
 
-- Incorporation\n- Shareholder Agreement\n- Shareholder Change\n- Shareholder Conflict\n- Business Acquisition\n- Corporate Advisory
+- Incorporation
+- Shareholder Agreement
+- Shareholder Change
+- Shareholder Conflict
+- Business Acquisition
+- Crisis Advisory

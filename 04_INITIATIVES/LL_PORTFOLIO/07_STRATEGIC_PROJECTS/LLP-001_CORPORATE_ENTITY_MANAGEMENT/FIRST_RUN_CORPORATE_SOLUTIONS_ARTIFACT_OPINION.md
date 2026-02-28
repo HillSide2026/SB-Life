@@ -35,7 +35,7 @@ This is a non-authoritative working artifact for ML1 review.
 - Tier 2: `BUSINESS_ACQUISITION`, `SHAREHOLDER_CONFLICT`
 3. Naming/governance mismatch to resolve:
 - `CRISIS_ADVISORY` should remain a Solution
-- `CORPORATE_ADVISORY` and `FRACTIONAL_ADVISORY` should be Strategies (not Solutions)
+- `CORPORATE_ADVISORY` and `FRACTIONAL_COUNSEL` should be Strategies (not Solutions)
 4. First run should be executed as a controlled pilot with Tier 1 only.
 
 ## First-Run Scope Opinion
@@ -47,7 +47,7 @@ This is a non-authoritative working artifact for ML1 review.
 - Tier 2: `BUSINESS_ACQUISITION`, `SHAREHOLDER_CONFLICT`
 
 ### Hold Pending Naming/Authority Decision
-- Reclassify `CORPORATE_ADVISORY` and `FRACTIONAL_ADVISORY` as Strategies
+- Reclassify `CORPORATE_ADVISORY` and `FRACTIONAL_COUNSEL` as Strategies
 - Keep `CRISIS_ADVISORY` as Solution
 
 ## Stage Artifact Matrix (Project Stages 1-5)
@@ -181,6 +181,6 @@ The project stages above govern initiative delivery. In parallel, matter executi
 
 1. Approve tier model: Tier 1 (`INCORPORATION`, `SHAREHOLDER_AGREEMENT`, `SHAREHOLDER_CHANGE`); Tier 2 (`BUSINESS_ACQUISITION`, `SHAREHOLDER_CONFLICT`).
 2. Approve first-run scope as Tier 1 only.
-3. Approve naming alignment: `CRISIS_ADVISORY` stays Solution; `CORPORATE_ADVISORY` and `FRACTIONAL_ADVISORY` move to Strategies.
+3. Approve naming alignment: `CRISIS_ADVISORY` stays Solution; `CORPORATE_ADVISORY` and `FRACTIONAL_COUNSEL` are Strategies.
 4. Approve Stage 2 planning expansion artifacts listed above.
 5. Approve measurement set for first-run quality and throughput.
