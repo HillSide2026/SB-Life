@@ -4,7 +4,7 @@ title: Corporate Solutions
 owner: ML1
 status: draft
 created_date: 2026-02-08
-last_updated: 2026-02-25
+last_updated: 2026-02-27
 tags: []
 ---
 
@@ -74,7 +74,8 @@ The following solution frame folders are implemented in this directory:
 - [SHAREHOLDER_CHANGE/](SHAREHOLDER_CHANGE/)
 - [SHAREHOLDER_CONFLICT/](SHAREHOLDER_CONFLICT/)
 - [BUSINESS_ACQUISITION/](BUSINESS_ACQUISITION/)
-- [CORPORATE_ADVISORY/](CORPORATE_ADVISORY/)
+- [CRISIS_ADVISORY/](CRISIS_ADVISORY/)
+- [FRACTIONAL_ADVISORY/](FRACTIONAL_ADVISORY/)
 
 ---
 
@@ -87,6 +88,6 @@ The following solution frame folders are implemented in this directory:
 | 3 | SHAREHOLDER_CHANGE | New Shareholder Admission · Share Transfer (Internal) · Share Transfer (Third Party) · Share Buy-Back / Redemption |
 | 4 | SHAREHOLDER_CONFLICT | Deadlock Resolution (with or without shareholder agreement) · Minority Oppression Advisory (with or without shareholder agreement) · Forced Exit / Buy-Sell Trigger (with or without shareholder agreement) |
 | 5 | BUSINESS_ACQUISITION | Asset Purchase (Small / Private) · Share Purchase (Private) · Internal Reorganization / Roll-Up · Management Buy-Out / Buy-In · Distressed Acquisition (Non-Insolvency) |
-| 6 | CRISES_ADVISORY | Regulatory Contact (Non-Payments) · Shareholder Breakdown · Transactional Collapse / Walk-Away · Contract Dispute |
-| 7 | FRACTIONAL_COUNSEL | Early-Stage General Counsel · Scaling / Growth-Stage Counsel · Transaction-Heavy Support · Board & Governance Support · Founder-Only Advisory |
+| 6 | CRISIS_ADVISORY | Regulatory Contact (Non-Payments) · Shareholder Breakdown · Transactional Collapse / Walk-Away · Contract Dispute |
+| 7 | FRACTIONAL_ADVISORY | Early-Stage General Counsel · Scaling / Growth-Stage Counsel · Transaction-Heavy Support · Board & Governance Support · Founder-Only Advisory |
 | 8 | CAP_TABLE_CLEAN-UP | Founder Exit · Cap Table |
