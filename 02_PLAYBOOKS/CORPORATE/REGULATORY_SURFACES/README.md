@@ -4,7 +4,7 @@ title: Regulatory Surfaces
 owner: ML1
 status: draft
 created_date: 2026-02-08
-last_updated: 2026-02-08
+last_updated: 2026-02-28
 tags: []
 ---
 
@@ -53,7 +53,10 @@ When this regulatory surface is activated
 ---
 
 ## Index
-
 | Surface | Jurisdiction | Last Updated |
 |---------|--------------|--------------|
-| TBD | | |
+| RS-ON-01 | Ontario | 2026-02-28 |
+| RS-FED-01 | Federal | 2026-02-28 |
+| RS-NUANS-01 | Cross-jurisdiction | 2026-02-28 |
+| RS-SEC-02 | Cross-jurisdiction | 2026-02-28 |
+| RS-TAX-01 | Cross-jurisdiction | 2026-02-28 |

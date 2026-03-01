@@ -4,7 +4,7 @@ title: Corporate Question Banks
 owner: ML1
 status: draft
 created_date: 2026-02-08
-last_updated: 2026-02-08
+last_updated: 2026-02-28
 tags: []
 ---
 
@@ -45,7 +45,15 @@ When to use this bank
 ---
 
 ## Index
-
 | Bank | Use Case |
 |------|----------|
-| TBD | |
+| QB-INC-CORE | INCORPORATION |
+| QB-INC-STATUTE | INCORPORATION |
+| QB-CORP-AUTH | Cross-solution governance checks |
+| QB-SHA-CORE | SHAREHOLDER_AGREEMENT |
+| QB-SHA-TYPE | SHAREHOLDER_AGREEMENT |
+| QB-GOV-ALLOC | SHAREHOLDER_AGREEMENT and SHAREHOLDER_CHANGE |
+| QB-EXIT | SHAREHOLDER_AGREEMENT and SHAREHOLDER_CHANGE |
+| QB-SH-CHANGE-CORE | SHAREHOLDER_CHANGE |
+| QB-SH-EXISTING | SHAREHOLDER_CHANGE |
+| QB-SH-NEW | SHAREHOLDER_CHANGE |

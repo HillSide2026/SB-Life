@@ -4,7 +4,7 @@ title: Decision Lenses
 owner: ML1
 status: draft
 created_date: 2026-02-08
-last_updated: 2026-02-08
+last_updated: 2026-02-28
 tags: []
 ---
 
@@ -56,7 +56,12 @@ If [conditions], then [recommendation]
 ---
 
 ## Index
-
 | Lens | Application | Last Updated |
 |------|-------------|--------------|
-| TBD | | |
+| DL-JURIS-01 | OBCA vs CBCA Selection | 2026-02-28 |
+| DL-STRUCT-01 | Share Structure Simplicity | 2026-02-28 |
+| DL-SA-USA-01 | SA vs USA Selection | 2026-02-28 |
+| DL-GOV-02 | Control vs Economics | 2026-02-28 |
+| DL-RISK-01 | Minority Oppression Surface | 2026-02-28 |
+| DL-TAX-01 | Tax Structure Considerations | 2026-02-28 |
+| DL-EXIT-01 | Exit Mechanism Selection | 2026-02-28 |
